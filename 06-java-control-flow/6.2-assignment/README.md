@@ -1,6 +1,6 @@
-# Java Control Flow — Assignment
+# 📝 Java Control Flow — Assignment
 
-## Instructions
+## 📌 Instructions
 
 - Solve each question in Java.
 - Use meaningful variable names and proper indentation.
@@ -10,7 +10,7 @@
 
 ---
 
-## Q1. Salary Increment
+## Q1. 💰 Salary Increment
 
 Write a program that assigns an increment according to the employee's current salary:
 
@@ -45,7 +45,7 @@ The higher threshold is checked first. A salary of exactly `20000` receives `200
 
 </details>
 
-## Q2. Largest of Three Numbers
+## Q2. 🔝 Largest of Three Numbers
 
 Write a program that reads three integers and prints the largest. If two or more values are equal and largest, the program must still produce the correct value.
 
@@ -75,7 +75,7 @@ if (a >= b && a >= c) {
 
 </details>
 
-## Q3. Character Classification
+## Q3. 🔤 Character Classification
 
 Write a program that checks whether a character is:
 
@@ -104,7 +104,7 @@ Do not use a simple `else` to label every remaining character as uppercase. Digi
 
 </details>
 
-## Q4. Loop Tracing
+## Q4. 🔍 Loop Tracing
 
 Without running the program, write its exact output and explain how many times the inner loop executes in total.
 
@@ -132,7 +132,7 @@ The outer loop executes three times. The inner loop executes twice for every out
 
 </details>
 
-## Q5. Fibonacci Number
+## Q5. 🌀 Fibonacci Number
 
 Write an iterative Java program that prints the \(n\)-th Fibonacci number using:
 
@@ -176,7 +176,7 @@ The example uses `int`; large Fibonacci values can overflow. A production-ready 
 
 </details>
 
-## Q6. Count a Digit
+## Q6. 🔢 Count a Digit
 
 Write a program that counts how many times a target digit occurs in a non-negative integer.
 
@@ -213,7 +213,7 @@ For a general solution, validate that `number >= 0` and `target` is between `0` 
 
 </details>
 
-## Q7. Reverse an Integer
+## Q7. 🔄 Reverse an Integer
 
 Write a program that reverses the digits of a positive integer.
 
@@ -241,7 +241,7 @@ If the input is `1200`, the numeric result is `21`, not `0021`; integer values d
 
 </details>
 
-## Q8. Weekday or Weekend
+## Q8. 📅 Weekday or Weekend
 
 Write a program that receives a day number from `1` to `7` and prints whether it is a weekday or weekend.
 
@@ -264,7 +264,7 @@ This uses arrow-style switch labels supported by modern Java. If your course req
 
 </details>
 
-## Q9. Nested Switch
+## Q9. 🪆 Nested Switch
 
 Write a program that selects a department and then a role within that department.
 
@@ -312,7 +312,7 @@ The outer `break` exits the outer traditional switch. The inner switch selects a
 
 </details>
 
-## Q10. Debug the Calculator Logic
+## Q10. 🐛 Debug the Calculator Logic
 
 Consider this code:
 
@@ -386,7 +386,7 @@ Because these are integers, division truncates the fractional part. For example,
 
 </details>
 
-## Reflection
+## 💭 Reflection
 
 After completing the assignment, make sure you can explain:
 

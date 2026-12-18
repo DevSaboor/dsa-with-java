@@ -1,10 +1,10 @@
-# Mini Project — Console Calculator
+# 🛠️ Mini Project — Console Calculator
 
-## Overview
+## 🎯 Overview
 
 Build a menu-driven calculator that performs basic arithmetic operations. This project combines conditional logic, loops, `switch`, user input, and input validation.
 
-## Features
+## ✨ Features
 
 - Addition, subtraction, multiplication, and integer division
 - Remainder operation
@@ -13,7 +13,7 @@ Build a menu-driven calculator that performs basic arithmetic operations. This p
 - Invalid operator/menu-choice handling
 - Clear output for each calculation
 
-## Concepts Practiced
+## 🧠 Concepts Practiced
 
 | Concept | Application |
 |---|---|
@@ -24,7 +24,7 @@ Build a menu-driven calculator that performs basic arithmetic operations. This p
 | Boolean conditions | Control the menu loop |
 | `Scanner` | Read menu choices and operands |
 
-## How to Run
+## ▶️ How to Run
 
 From this directory, compile and run:
 
@@ -35,7 +35,7 @@ java Calculator
 
 Ensure a compatible JDK is installed and available in your terminal.
 
-## Example Session
+## 🧪 Example Session
 
 ```text
 === Console Calculator ===
@@ -56,7 +56,7 @@ Choose an option: 0
 Calculator closed.
 ```
 
-## Implementation Notes
+## 📝 Implementation Notes
 
 - This calculator uses `double` for operands, so division can produce fractional results.
 - The remainder operator `%` is supported for numeric operands.
@@ -64,7 +64,7 @@ Calculator closed.
 - Division and remainder by zero are rejected.
 - The calculator does not implement advanced operations, expression parsing, or operator precedence.
 
-## Possible Extensions
+## 🚀 Possible Extensions
 
 Try these only after the core version works:
 

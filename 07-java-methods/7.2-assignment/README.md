@@ -1,6 +1,6 @@
-# Java Methods — Assignment
+# 📝 Java Methods — Assignment
 
-## Instructions
+## 📌 Instructions
 
 - Write each solution in Java.
 - Keep methods focused on one task.
@@ -9,7 +9,7 @@
 
 ---
 
-## Q1. Reusable Sum Method
+## Q1. ➕ Reusable Sum Method
 
 Create a method `sum(int a, int b)` that returns the sum of two integers. Call it three times with different arguments and print the results.
 
@@ -37,7 +37,7 @@ Output:
 
 </details>
 
-## Q2. `void` vs. Return Value
+## Q2. ↩️ `void` vs. Return Value
 
 Write two methods:
 
@@ -67,7 +67,7 @@ static void printSquare(int n) {
 
 </details>
 
-## Q3. Trace Pass-by-Value
+## Q3. 🔍 Trace Pass-by-Value
 
 What does the following program print? Explain why.
 
@@ -94,7 +94,7 @@ The parameter `x` receives a copy of `n`'s value. Assigning `50` to `x` does not
 
 </details>
 
-## Q4. Array Mutation vs. Reassignment
+## Q4. 🧺 Array Mutation vs. Reassignment
 
 Predict the output of both calls.
 
@@ -130,7 +130,7 @@ public static void main(String[] args) {
 
 </details>
 
-## Q5. Scope and Shadowing
+## Q5. 🔭 Scope and Shadowing
 
 Find the output. Then explain why `fun()` does not print the local value declared in `main()`.
 
@@ -166,7 +166,7 @@ The local variable `x` shadows the field only within `main()`'s scope. The separ
 
 </details>
 
-## Q6. Varargs
+## Q6. 🎒 Varargs
 
 Write a method `sumAll(int... values)` that returns the sum of any number of integers. It must return `0` when called with no arguments.
 
@@ -195,7 +195,7 @@ The varargs parameter is treated as an array. An empty call supplies an empty ar
 
 </details>
 
-## Q7. Method Overloading
+## Q7. 🔀 Method Overloading
 
 Create overloaded `area()` methods for:
 
@@ -221,7 +221,7 @@ The parameter lists differ in their number of parameters. Java cannot choose an 
 
 </details>
 
-## Q8. Prime Checking Method
+## Q8. 🧮 Prime Checking Method
 
 Write `isPrime(int n)` that returns `false` for numbers less than or equal to `1`, and otherwise checks for factors only up to the square root of `n`.
 
@@ -259,7 +259,7 @@ Expected results:
 
 </details>
 
-## Q9. Three-Digit Armstrong Number
+## Q9. 💪 Three-Digit Armstrong Number
 
 Create `isArmstrong(int n)` that checks whether a three-digit number equals the sum of the cubes of its digits. Use the method to print all three-digit Armstrong numbers.
 
@@ -301,7 +301,7 @@ Expected output:
 
 </details>
 
-## Q10. Refactor Duplicated Logic
+## Q10. ♻️ Refactor Duplicated Logic
 
 Consider a program that repeats the same addition logic and output in several places. Explain how extracting a method improves maintainability. Then create a method that accepts two integers and returns their sum, and use it from at least three places.
 
@@ -326,7 +326,7 @@ System.out.println(sum(100, -1));
 
 </details>
 
-## Reflection
+## 💭 Reflection
 
 After finishing, make sure you can explain:
 

@@ -1,10 +1,10 @@
-# Mini Project — Number Toolkit
+# 🛠️ Mini Project — Number Toolkit
 
-## Overview
+## 🎯 Overview
 
 Build a console-based Java program that uses reusable methods to perform number-related operations. Instead of placing every algorithm directly inside `main()`, separate each operation into a method.
 
-## Features
+## ✨ Features
 
 - Check whether an integer is prime.
 - Check whether an integer is a three-digit Armstrong number.
@@ -13,7 +13,7 @@ Build a console-based Java program that uses reusable methods to perform number-
 - Demonstrate method overloading.
 - Handle invalid menu choices.
 
-## Concepts Practiced
+## 🧠 Concepts Practiced
 
 | Concept | Application |
 |---|---|
@@ -25,7 +25,7 @@ Build a console-based Java program that uses reusable methods to perform number-
 | `switch` and loops | Menu selection and repetition |
 | Scope | Keep temporary variables local to their methods |
 
-## How to Run
+## ▶️ How to Run
 
 Compile and run from this directory:
 
@@ -34,7 +34,7 @@ javac NumberToolkit.java
 java NumberToolkit
 ```
 
-## Example Session
+## 🧪 Example Session
 
 ```text
 === Number Toolkit ===
@@ -53,7 +53,7 @@ Choose an option: 0
 Toolkit closed.
 ```
 
-## Design Notes
+## 📝 Design Notes
 
 - `main()` handles the menu and user interaction.
 - Each calculation is implemented in a separate method.
@@ -62,7 +62,7 @@ Toolkit closed.
 - `sum(int... values)` accepts zero or more integer arguments.
 - Invalid numeric input is handled without terminating the program unexpectedly.
 
-## Possible Extensions
+## 🚀 Possible Extensions
 
 1. Add a digit-counting method.
 2. Add a method to reverse a positive integer.

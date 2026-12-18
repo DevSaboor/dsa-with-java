@@ -1,8 +1,8 @@
-# Java Control Flow
+# 🧭 Java Control Flow
 
 Control flow determines **which statements execute, in what order, and how many times**. Java provides conditional statements, loops, and `switch` constructs to control program execution.
 
-## 1. Conditional Statements
+## 1. 🚦 Conditional Statements
 
 Conditional statements select a path based on a Boolean expression (`true` or `false`).
 
@@ -73,7 +73,7 @@ if (age >= 18) {
 
 Use nesting when one decision depends on another. If conditions are independent, separate statements may be clearer.
 
-## 2. Boolean and Logical Operators
+## 2. ✅ Boolean and Logical Operators
 
 | Operator | Meaning | Example |
 |---|---|---|
@@ -102,7 +102,7 @@ if (number != 0 && 100 / number > 5) {
 
 The first condition protects the division from a zero divisor. If `number` is `0`, the second expression is skipped.
 
-## 3. Character Range Checks
+## 3. 🔤 Character Range Checks
 
 Java's relational operators can compare `char` values.
 
@@ -124,7 +124,7 @@ Important: use `>=` and `<=` to include the boundary characters. Using `ch > 'a'
 
 This range-checking approach covers basic English letters, not every letter from every writing system.
 
-## 4. Loops
+## 4. 🔁 Loops
 
 Loops repeat a block while a condition allows execution. The choice of loop depends on when the condition is checked and whether the number of iterations is known.
 
@@ -214,7 +214,7 @@ These loops can often solve the same problem. Choose the one that makes the inte
 
 Always trace the initialization, condition, body, and update when debugging a loop.
 
-## 5. Nested Loops
+## 5. 🪆 Nested Loops
 
 A nested loop is a loop inside another loop. The inner loop completes its iterations for each iteration of the outer loop.
 
@@ -241,7 +241,7 @@ The outer loop runs three times. For each outer iteration, the inner loop runs t
 
 Do not assume every nested loop is automatically \(O(n^2)\). Complexity depends on the actual iteration counts of both loops.
 
-## 6. `break` and `continue`
+## 6. ⏭️ `break` and `continue`
 
 ### `break`
 
@@ -288,7 +288,7 @@ Output:
 
 With nested loops, `break` and `continue` affect the nearest enclosing loop, not every loop at once.
 
-## 7. `switch` Statements
+## 7. 🎛️ `switch` Statements
 
 A `switch` selects a branch by matching one expression against possible case values. It can be clearer than a long `if-else-if` ladder when comparing one value against several discrete options.
 
@@ -410,7 +410,7 @@ switch (department) {
 
 Keep nested switches small and clearly indented. For complex decision trees, separate methods may improve readability.
 
-## 8. Comparing Strings Correctly
+## 8. ⚖️ Comparing Strings Correctly
 
 Use `.equals()` to compare String contents.
 
@@ -442,7 +442,7 @@ switch (command) {
 }
 ```
 
-## 9. Worked Algorithm Examples
+## 9. 🧠 Worked Algorithm Examples
 
 These examples apply conditionals and loops to common problems.
 
@@ -541,7 +541,7 @@ Output: `4321`
 
 This version assumes a positive input and that the reversed value fits in `int`. Integer overflow is possible for sufficiently large values.
 
-## 10. Debugging Control Flow
+## 10. 🐛 Debugging Control Flow
 
 When a program behaves unexpectedly:
 
@@ -563,7 +563,7 @@ When a program behaves unexpectedly:
 - Failing to handle zero or invalid inputs in digit-processing algorithms.
 - Assuming nested loops always have quadratic complexity.
 
-## Key Takeaways
+## 🔑 Key Takeaways
 
 - Conditionals choose execution paths; loops repeat statements.
 - Loop selection depends on when the condition is checked and how the repetition is controlled.

@@ -1,10 +1,10 @@
-# Java Methods
+# 🧩 Java Methods
 
 A **method** is a named, reusable block of code that performs a task. A method runs when it is called, allowing you to organize logic, avoid duplication, and divide a program into manageable parts.
 
 In Java, methods are declared inside classes or interfaces. The term *function* is commonly used in programming generally, but Java's usual term for these class-associated operations is *method*.
 
-## 1. Why Methods Matter
+## 1. 🤔 Why Methods Matter
 
 ### The DRY principle
 
@@ -27,7 +27,7 @@ System.out.println(sum(10, 20)); // 30
 
 The method is written once but used multiple times.
 
-## 2. Method Syntax
+## 2. 🧱 Method Syntax
 
 ```java
 static int sum(int a, int b) {
@@ -60,7 +60,7 @@ When `sum(5, 8)` is called, the values `5` and `8` are passed to the parameters 
 - **Argument:** A value or expression supplied when calling the method, such as `5` or `8`.
 - **Method call/invocation:** The act of executing a method by calling it.
 
-## 3. Return Types and `void`
+## 3. ↩️ Return Types and `void`
 
 A method's return type describes the kind of result it can provide to its caller.
 
@@ -150,7 +150,7 @@ double result = half(5); // Valid
 
 A compatible value may be returned through permitted conversions. Do not assume that every numeric conversion is exact; for example, converting an `int` to `float` can lose precision.
 
-## 4. Static and Instance Methods
+## 4. 🏷️ Static and Instance Methods
 
 A `static` method belongs to the class rather than to an individual object.
 
@@ -187,7 +187,7 @@ A static method cannot directly access an instance field or call an instance met
 
 For the beginner examples in this chapter, `static` methods are convenient because they can be called directly from `main()`.
 
-## 5. Pass-by-Value in Java
+## 5. 📦 Pass-by-Value in Java
 
 **Java is strictly pass-by-value.** Whenever a method is called, each parameter receives a copy of the argument's value.
 
@@ -292,7 +292,7 @@ Reassigning `name` does not change `original`. This is not an exception to pass-
 
 Conceptually, method calls have their own execution frames and local variables. Objects and arrays are typically represented in heap memory. Exact memory implementation details are JVM-dependent, so use stack/heap diagrams to understand reference sharing rather than as a universal rule for every variable.
 
-## 6. Variable Scope
+## 6. 🔭 Variable Scope
 
 **Scope** determines where a variable can be accessed in source code.
 
@@ -357,7 +357,7 @@ for (int i = 0; i < 3; i++) {
 
 The variable `i`, declared in the `for` header, is scoped to that loop statement. A variable declared inside a loop body is likewise limited to its declaring block.
 
-## 7. Shadowing
+## 7. 👥 Shadowing
 
 **Shadowing** occurs when a declaration with the same name takes precedence over another variable or field in a particular scope.
 
@@ -400,7 +400,7 @@ Declaring the local `x` shadows the field within its scope. Reading the local va
 
 Fields do receive default values when not explicitly initialized; local variables must be definitely assigned before use.
 
-## 8. Variable-Length Arguments (Varargs)
+## 8. 🎒 Variable-Length Arguments (Varargs)
 
 Varargs let a method accept zero or more arguments of the same declared type.
 
@@ -453,7 +453,7 @@ static void demo(String... values) { }
 
 With no arguments, both overloads are applicable, and neither is more specific for this call. The compiler cannot choose one.
 
-## 9. Method Overloading
+## 9. 🔀 Method Overloading
 
 **Method overloading** means declaring multiple methods with the same name but different parameter lists.
 
@@ -509,7 +509,7 @@ static void display(int value) { }
 // static void display(int number) { }
 ```
 
-## 10. Method-Based Algorithms
+## 10. ⚙️ Method-Based Algorithms
 
 Methods make algorithms reusable and easier to test independently.
 
@@ -581,7 +581,7 @@ for (int n = 100; n <= 999; n++) {
 }
 ```
 
-## 11. Debugging and Common Mistakes
+## 11. 🐛 Debugging and Common Mistakes
 
 - Confusing a parameter with an argument.
 - Trying to store the result of a `void` method.
@@ -595,7 +595,7 @@ for (int n = 100; n <= 999; n++) {
 - Placing a varargs parameter before another parameter.
 - Assuming a method named `isPrime` or `isArmstrong` handles every possible input without checking its defined range.
 
-## Key Takeaways
+## 🔑 Key Takeaways
 
 - Methods package logic into reusable units.
 - Parameters receive copies of argument values; Java is always pass-by-value.
