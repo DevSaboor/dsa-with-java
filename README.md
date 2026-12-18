@@ -12,10 +12,10 @@ The goal isn't just to collect notes or copy solutions. It's to **understand the
 
 * 📚 **Study Notes** — Clean notes covering the concepts taught in each lesson
 * 💻 **Java Implementations** — Algorithms and data structures implemented while learning
-* 📝 **Assignments** — Small tasks to reinforce theoretical concepts
-* 🛠️ **Mini-Projects** — Small projects built when the lesson involves enough practical coding
-* 🧩 **LeetCode Problems** — Relevant problems selected from the concepts I've learned
-* 📈 **Progress Tracking** — Documentation of my learning progress over time
+* 📝 **Assignments** — Small tasks to reinforce theoretical concepts, with hidden solutions for self-checking
+* 🛠️ **Mini-Projects** — Small console projects built when the lesson involves enough practical coding
+* 🧩 **LeetCode Problems** — Relevant problems selected from the concepts I've learned, with progressive hints
+* 📈 **Progress Tracking** — The table below, updated as each chapter is finished
 
 ---
 
@@ -41,41 +41,60 @@ The focus is on gradually building strong fundamentals before moving into more a
 
 ---
 
+## 📈 Progress
+
+| # | Chapter | 📚 Notes | 📝 Assignment | 🛠️ Mini-Project | 🧩 LeetCode |
+|---|---|:---:|:---:|---|:---:|
+| 01 | [Introduction to Programming](01-intro-to-programming/) | ✅ | ✅ | — | — |
+| 02 | [Flow of Program](02-flow-of-program/) | ✅ | ✅ | — | — |
+| 03 | [Introduction to DSA](03-intro-to-dsa/) | ✅ | ✅ | — | — |
+| 04 | [Introduction to Java](04-introduction-to-java/) | ✅ | ✅ | — | — |
+| 05 | [Java Basics](05-java-basics/) | ✅ | ✅ | ✅ Multi-Converter | — |
+| 06 | [Java Control Flow](06-java-control-flow/) | ✅ | ✅ | ✅ Calculator | — |
+| 07 | [Java Methods](07-java-methods/) | ✅ | ✅ | ✅ Number Toolkit | ✅ 5 problems |
+| 08 | Arrays | 🔜 | 🔜 | 🔜 | 🔜 |
+
+**Chapters completed: 7**
+
+---
+
+## 📂 Repository Structure
+
+Every chapter follows the same pattern:
+
+```text
+dsa-with-java/
+│
+├── README.md
+├── images/                       ← diagrams used in notes
+│
+├── 07-java-methods/
+│   ├── 7.1-notes/
+│   │   └── README.md
+│   ├── 7.2-assignment/
+│   │   └── README.md
+│   ├── 7.3-mini-project/
+│   │   ├── README.md
+│   │   └── NumberToolkit.java
+│   └── 7.4-leetcode/
+│       ├── README.md             ← problem index for the chapter
+│       └── 1281-subtract-product-and-sum/
+│           ├── README.md         ← problem, hints, complexity
+│           └── Solution.java
+│
+└── 08-.../                       ← next chapter, same layout
+```
+
+Not every chapter has a mini-project or LeetCode section. Those are added only when the material genuinely fits.
+
+---
+
 ## 🛠️ Tech Stack
 
 * **Language:** Java
 * **IDE:** IntelliJ IDEA / VS Code
 * **Problem Solving:** LeetCode
 * **Version Control:** Git & GitHub
-
----
-
-## 📂 Repository Structure
-
-```text
-dsa-journey/
-│
-├── README.md
-│
-├── 01-introduction-to-programming/
-│   ├── notes.md
-│   ├── assignment.md
-│   └── code/
-│
-├── 02-.../
-│   ├── notes.md
-│   ├── assignment.md
-│   └── code/
-│
-├── 03-.../
-│   ├── notes.md
-│   └── code/
-│
-└── progress/
-    └── learning-log.md
-```
-
-The structure may evolve as the amount of material grows.
 
 ---
 
@@ -114,18 +133,6 @@ Projects are designed around concepts I have already learned, so they gradually 
 
 ---
 
-## 📈 Progress
-
-This repository is a work in progress.
-
-New concepts, implementations, assignments, projects, and problem-solving practice will be added as I continue learning.
-
-```text
-[████░░░░░░░░░░░░░░░░] Learning...
-```
-
----
-
 ## 🎯 Goals
 
 By the end of this journey, I want to be able to:
@@ -150,7 +157,7 @@ It is not intended to replace the original course material. Credit goes to the r
 
 ## 🚀 Current Status
 
-**Learning DSA — in progress.**
+**Learning DSA — in progress.** Next up: **Arrays**.
 
 One concept at a time. One bug at a time. One `ArrayIndexOutOfBoundsException` at a time. 💀
 
