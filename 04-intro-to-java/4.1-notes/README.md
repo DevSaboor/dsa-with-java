@@ -80,7 +80,14 @@ Java uses a compilation step to transform the source code into another form.
 
 The basic Java execution flow is:
 
-<img width="700" alt="img-18" src="../../images/img-18.jpg" />
+```mermaid
+flowchart TD
+    A["JAVA SOURCE CODE<br/>Main.java"] --> B["JAVA COMPILER<br/>javac"]
+    B --> C["JAVA BYTECODE<br/>Main.class"]
+    C --> D["JVM"]
+    D --> E["NATIVE MACHINE CODE"]
+    E --> F["HARDWARE"]
+```
 
 There are three important things to understand:
 
@@ -195,7 +202,15 @@ The bytecode acts as an intermediate layer between the Java program and the unde
 
 Therefore:
 
-<img width="700" alt="img-19" src="../../images/img-19.jpg" />
+```mermaid
+flowchart TD
+    A["SAME JAVA BYTECODE<br/>Main.class"] --> W["WINDOWS"]
+    A --> L["LINUX"]
+    A --> M["MACOS"]
+    W --> WJ["JVM"]
+    L --> LJ["JVM"]
+    M --> MJ["JVM"]
+```
 
 This is the basic idea behind:
 
@@ -367,7 +382,19 @@ They operate at different stages.
 
 Putting everything together:
 
-<img width="700" alt="img-20" src="../../images/img-20.jpg" />
+```mermaid
+flowchart TD
+    DEV["DEVELOPMENT"] --> S["Java Source Code<br/>.java"]
+    S -- "javac" --> B["Java Bytecode<br/>.class"]
+    B --> J["JVM"]
+    J --> CL["Class Loading"]
+    J --> I["Interpreter"]
+    J --> JIT["JIT"]
+    CL --> N["Native Execution"]
+    I --> N
+    JIT --> N
+    N --> H["Hardware"]
+```
 
 The key distinction is:
 
@@ -390,7 +417,19 @@ When a Java program is started, the JVM performs several major tasks.
 
 A simplified view is:
 
-<img width="700" alt="img-21" src="../../images/img-21.jpg" />
+```mermaid
+flowchart TD
+    IN["INPUT<br/>.class bytecode"] --> CL["LOADING<br/>Class Loader"]
+    CL --> V["VERIFICATION<br/>Verification"]
+    V --> EE
+    subgraph EE["EXECUTION: Execution Engine"]
+        direction LR
+        INT["Interpreter path<br/>(line by line)"] -. "optimizes" .-> JIT["Compiler path: JIT Compiler<br/>(compiled machine code)"]
+    end
+    INT --> OUT["OUTPUT<br/>Native Execution"]
+    JIT --> OUT
+    OUT --> SR["System Resources"]
+```
 
 You do not need to memorize every internal JVM detail yet.
 
@@ -460,7 +499,13 @@ At this stage, only a high-level understanding is necessary.
 
 A simplified JVM memory picture is:
 
-<img width="700" alt="img-22" src="../../images/img-22.jpg" />
+```mermaid
+flowchart TD
+    M["JVM MEMORY"] --> S["STACK"]
+    M --> H["HEAP"]
+    S --> S2["Active calls<br/>Local data"]
+    H --> H2["Objects / arrays<br/>dynamically allocated"]
+```
 
 ### Stack
 
@@ -711,7 +756,12 @@ The Java extension pack should also provide features such as:
 
 Before moving into Java syntax, make sure these three things work:
 
-<img width="700" alt="img-23" src="../../images/img-23.jpg" />
+```mermaid
+flowchart TD
+    A["1. JDK INSTALLED<br/>java --version<br/>javac --version"] --> B["2. VS CODE INSTALLED"]
+    B --> C["3. EXTENSION PACK INSTALLED"]
+    C --> D(["READY FOR JAVA"])
+```
 
 At this point, you have the environment required for the next chapter.
 

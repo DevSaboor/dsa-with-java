@@ -28,7 +28,16 @@ It uses standard symbols to show:
 
 #### Basic Flowchart Structure
 
-<img width="700" alt="img-9" src="../../images/img-9.jpg" />
+```mermaid
+flowchart TD
+    S(["START"]) --> I[/"INPUT"/]
+    I --> P["PROCESS"]
+    P --> C{"CONDITION"}
+    C -- "YES" --> Y["ACTION (YES)"]
+    C -- "NO" --> N["ACTION (NO)"]
+    Y --> E(["STOP"])
+    N --> E
+```
 
 ---
 
@@ -44,7 +53,16 @@ Take a salary as input.
 
 #### Flowchart
 
-<img width="700" alt="img-10" src="../../images/img-10.jpg" />
+```mermaid
+flowchart TD
+    S(["START"]) --> R[/"Read SALARY"/]
+    R --> C{"SALARY > 10000 ?"}
+    C -- "YES" --> A["SALARY := SALARY + 2000"]
+    C -- "NO" --> B["SALARY := SALARY + 1000"]
+    A --> W[/"Write SALARY"/]
+    B --> W
+    W --> E(["EXIT"])
+```
 
 ---
 
@@ -54,7 +72,22 @@ A **prime number** is a number greater than `1` that is divisible only by `1` an
 
 A basic prime-checking algorithm tests possible divisors from `2` up to `N - 1`.
 
-<img width="700" alt="img-11" src="../../images/img-11.jpg" />
+```mermaid
+flowchart TD
+    S(["START"]) --> R[/"Read N"/]
+    R --> A{"N <= 1 ?"}
+    A -- "YES" --> W1[/"Write 'Neither prime nor composite'"/]
+    W1 --> X1(["EXIT"])
+    A -- "NO" --> C0["C := 2"]
+    C0 --> B{"C < N ?"}
+    B -- "NO" --> W2[/"Write 'Prime'"/]
+    W2 --> X2(["EXIT"])
+    B -- "YES" --> D{"N MOD C = 0 ?"}
+    D -- "YES" --> W3[/"Write 'Not Prime'"/]
+    W3 --> X3(["EXIT"])
+    D -- "NO" --> I1["C := C + 1"]
+    I1 --> B
+```
 
 ---
 

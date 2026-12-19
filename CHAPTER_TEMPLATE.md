@@ -37,7 +37,7 @@ NN-short-name/
 * Use **visuals** where a picture beats a paragraph:
   * Mermaid (` ```mermaid `) for flowcharts and call sequences.
   * ` ```text ` diagrams for memory pictures, traces, and execution order.
-  * No new screenshots. Older chapters keep theirs.
+  * No image files. Every diagram lives in the markdown, so it stays editable and consistent.
 * Footer: a divider, then Previous / Home / Next links.
 
 ---

@@ -54,13 +54,28 @@ the JVM loads and executes the bytecode.
 
 Modern JVMs can interpret bytecode and also use a **JIT (Just-In-Time) compiler** to compile frequently executed parts into native machine instructions.
 
-<img width="700" alt="img-24" src="../../images/img-24.jpg" />
+```mermaid
+flowchart TD
+    A[".class Bytecode"] --> J["JVM"]
+    J --> I["Interpreter"]
+    J --> T["JIT Compiler"]
+    I --> M["Machine-level execution"]
+    T --> M
+```
 
 ### Why Java Is Platform Independent
 
 The same compiled Java bytecode can generally run on different operating systems as long as a compatible JVM exists.
 
-<img width="700" alt="img-25" src="../../images/img-25.jpg" />
+```mermaid
+flowchart TD
+    M["Main.class"] --> L["Linux JVM"]
+    M --> W["Windows JVM"]
+    M --> A["macOS JVM"]
+    L --> LE["Execution"]
+    W --> WE["Execution"]
+    A --> AE["Execution"]
+```
 
 This is the basic idea behind:
 
@@ -904,7 +919,16 @@ while (count <= 5) {
 
 Execution:
 
-<img width="700" alt="img-26" src="../../images/img-26.jpg" />
+```mermaid
+flowchart TD
+    A["Check condition"] --> B{"true?"}
+    B -- "yes" --> C["body"]
+    C --> D["update"]
+    D --> E["check again"]
+    E --> A
+    B -- "no" --> F["exit"]
+    F --> G(["LOOP COMPLETE"])
+```
 
 ---
 

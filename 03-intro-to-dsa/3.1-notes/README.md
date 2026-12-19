@@ -9,7 +9,11 @@ It combines two closely related ideas:
 * **Data Structures** → how data is organized and stored
 * **Algorithms** → how problems are solved using a sequence of steps
 
-<img width="700" alt="img-13" src="../../images/img-13.jpg" />
+```mermaid
+flowchart TD
+    DSA["DSA"] --> DS["Data Structures<br/>Organize data"]
+    DSA --> AL["Algorithms<br/>Solve problems"]
+```
 
 ---
 
@@ -172,7 +176,17 @@ Data structures can broadly be classified as:
 * **Linear**
 * **Non-linear**
 
-<img width="700" alt="img-14" src="../../images/img-14.jpg" />
+```mermaid
+flowchart TD
+    D["DATA STRUCTURES"] --> L["LINEAR STRUCTURES"]
+    D --> N["NON-LINEAR STRUCTURES"]
+    L --> A["ARRAYS"]
+    L --> S["STACKS"]
+    L --> Q["QUEUES"]
+    L --> LL["LINKED LISTS"]
+    N --> T["TREES"]
+    N --> G["GRAPHS"]
+```
 
 
 ### Linear Data Structures
@@ -227,7 +241,13 @@ They may form:
 
 A tree represents hierarchical relationships.
 
-<img width="700" alt="img-15" src="../../images/img-15.jpg" />
+```mermaid
+flowchart TD
+    R["Root"] --> N1["Node"]
+    R --> N2["Node"]
+    N1 --> N3["Node"]
+    N1 --> N4["Node"]
+```
 
 Examples include:
 
@@ -246,7 +266,13 @@ Applications include:
 
 A graph consists of **vertices (nodes)** connected by **edges**.
 
-<img width="700" alt="img-16" src="../../images/img-16.jpg" />
+```mermaid
+flowchart LR
+    A(("A")) --- B(("B"))
+    A --- C(("C"))
+    B --- D(("D"))
+    C --- D
+```
 
 Graphs can represent:
 
@@ -263,7 +289,11 @@ Graphs can represent:
 
 The two main resources we analyze are:
 
-<img width="700" alt="img-17" src="../../images/img-17.jpg" />
+```mermaid
+flowchart TD
+    AA(("Algorithm<br/>Analysis")) --> T(("Time"))
+    AA --> S(("Space"))
+```
 
 ### Time
 

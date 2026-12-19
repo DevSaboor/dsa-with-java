@@ -119,7 +119,15 @@ Java source code is compiled into platform-independent bytecode.
 
 The same bytecode can be executed on different operating systems using a JVM designed for that platform.
 
-<img width="700" alt="img-19" src="../../images/img-19.jpg" />
+```mermaid
+flowchart TD
+    A["SAME JAVA BYTECODE<br/>Main.class"] --> W["WINDOWS"]
+    A --> L["LINUX"]
+    A --> M["MACOS"]
+    W --> WJ["JVM"]
+    L --> LJ["JVM"]
+    M --> MJ["JVM"]
+```
 
 The JVM itself is platform-dependent because it must interact with the specific operating system and hardware of the host machine.
 

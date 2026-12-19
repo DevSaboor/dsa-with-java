@@ -153,7 +153,16 @@ int[] x = {100};
 
 Conceptually:
 
-<img width="700" alt="img-6" src="../../images/img-6.jpg" />
+```mermaid
+flowchart LR
+    subgraph STACK
+        x["x"]
+    end
+    subgraph HEAP
+        o["[100]"]
+    end
+    x --> o
+```
 
 * `x` refers to `[100]`
 * `y` does not exist yet
@@ -171,7 +180,18 @@ int[] y = x;
 
 Conceptually:
 
-<img width="700" alt="img-7" src="../../images/img-7.jpg" />
+```mermaid
+flowchart LR
+    subgraph STACK
+        x["x"]
+        y["y"]
+    end
+    subgraph HEAP
+        o["[100]"]
+    end
+    x --> o
+    y --> o
+```
 
 * `x` refers to `[100]`
 * `y` refers to the **same** `[100]` array
@@ -191,7 +211,19 @@ x = new int[]{200};
 
 Conceptually:
 
-<img width="700" alt="img-8" src="../../images/img-8.jpg" />
+```mermaid
+flowchart LR
+    subgraph STACK
+        x["x"]
+        y["y"]
+    end
+    subgraph HEAP
+        a["[200]"]
+        b["[100]"]
+    end
+    x --> a
+    y --> b
+```
 
 * `x` now refers to `[200]`
 * `y` still refers to `[100]`

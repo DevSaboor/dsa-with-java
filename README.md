@@ -67,7 +67,6 @@ dsa-with-java/
 │
 ├── README.md
 ├── CHAPTER_TEMPLATE.md           ← the layout every chapter follows
-├── images/                       ← screenshots used in the early notes
 │
 ├── 07-java-methods/
 │   ├── 7.1-notes/

@@ -195,7 +195,15 @@ Your flowchart must use:
 <details>
 <summary><b>Click to reveal the Answer</b></summary>
 
-<img width="700" alt="img-12" src="../../images/img-12.jpg" />
+```mermaid
+flowchart TD
+    S(["START"]) --> R[/"Read N"/]
+    R --> C{"N > 0 ?"}
+    C -- "YES" --> P[/"Write 'Positive'"/]
+    C -- "NO" --> Q[/"Write 'Not Positive'"/]
+    P --> E(["EXIT"])
+    Q --> E
+```
 
 </details>
 

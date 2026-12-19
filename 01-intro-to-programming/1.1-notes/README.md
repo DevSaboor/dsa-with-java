@@ -10,7 +10,12 @@ Writing programs directly in binary would be extremely difficult for humans, so 
 
 **Programming** is the process of writing instructions that tell a computer what to do using a programming language.
 
-<img width="700" alt="img-1" src="../../images/img-1.jpg" />
+```mermaid
+flowchart TD
+    H["HUMAN"] -- "writes code" --> P["PROGRAMMING LANGUAGE<br/>(Java, Python, C++, ...)"]
+    P -- "translated / compiled" --> M["MACHINE INSTRUCTIONS"]
+    M --> C["COMPUTER"]
+```
 
 ---
 
@@ -155,7 +160,12 @@ It should **not** be taught as a reference variable pointing to an `Integer` obj
 
 Conceptually:
 
-<img width="700" alt="img-2" src="../../images/img-2.jpg" />
+```mermaid
+flowchart LR
+    subgraph STACK
+        a["a = 10"]
+    end
+```
 
 ---
 
@@ -171,7 +181,16 @@ int[] a = {1, 3, 5, 9};
 
 A simplified representation is:
 
-<img width="700" alt="img-3" src="../../images/img-3.jpg" />
+```mermaid
+flowchart LR
+    subgraph STACK
+        a["a"]
+    end
+    subgraph HEAP
+        arr["[1, 3, 5, 9]"]
+    end
+    a --> arr
+```
 
 The reference stored by `a` allows the program to access the array object.
 
@@ -188,7 +207,18 @@ int[] b = a;
 
 A simplified representation:
 
-<img width="700" alt="img-4" src="../../images/img-4.jpg" />
+```mermaid
+flowchart LR
+    subgraph STACK
+        a["a"]
+        b["b"]
+    end
+    subgraph HEAP
+        arr["[1, 3, 5, 9]"]
+    end
+    a --> arr
+    b --> arr
+```
 
 Both `a` and `b` refer to the **same array object**.
 
@@ -245,7 +275,32 @@ After the second statement, `a` refers to the new array.
 
 Conceptually:
 
-<img width="700" alt="img-5" src="../../images/img-5.jpg" />
+**Before reassignment:**
+
+```mermaid
+flowchart LR
+    subgraph STACK
+        a["a"]
+    end
+    subgraph HEAP
+        old["[1, 2, 3]"]
+    end
+    a --> old
+```
+
+**After reassignment:**
+
+```mermaid
+flowchart LR
+    subgraph STACK
+        a["a"]
+    end
+    subgraph HEAP
+        old["[1, 2, 3]<br/>(no reference left)"]
+        new["[4, 5, 6]"]
+    end
+    a --> new
+```
 
 If no other references point to `[1, 2, 3]`, that object becomes **unreachable**.
 
