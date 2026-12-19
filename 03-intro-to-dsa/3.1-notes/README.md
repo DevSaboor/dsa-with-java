@@ -1,6 +1,6 @@
 # 🧠 Introduction to DSA, Time & Space Complexity
 
-## 1. What is DSA?
+## 1. 🤔 What is DSA?
 
 **DSA** stands for **Data Structures and Algorithms**.
 
@@ -13,7 +13,7 @@ It combines two closely related ideas:
 
 ---
 
-## 2. Data Structures
+## 2. 🗂️ Data Structures
 
 A **data structure** is a systematic way of organizing and storing data so that it can be accessed and modified effectively.
 
@@ -41,7 +41,7 @@ The important idea is:
 
 ---
 
-## 3. Algorithms
+## 3. ⚙️ Algorithms
 
 An **algorithm** is a finite sequence of well-defined and unambiguous steps used to solve a problem or perform a task.
 
@@ -77,7 +77,7 @@ We are describing the **logic of the solution**.
 
 ---
 
-## 4. Characteristics of a Good Algorithm
+## 4. ✅ Characteristics of a Good Algorithm
 
 A good algorithm should have several important characteristics.
 
@@ -121,7 +121,7 @@ The logic should be simple enough to read, verify, explain, and maintain.
 
 ---
 
-# 5. Why DSA Matters
+## 5. 🎯 Why DSA Matters
 
 Two algorithms can solve the same problem while requiring very different amounts of work.
 
@@ -165,7 +165,7 @@ It is about **choosing appropriate ways to organize data and solve problems effi
 
 ---
 
-# 6. Classification of Data Structures
+## 6. 🌳 Classification of Data Structures
 
 Data structures can broadly be classified as:
 
@@ -175,21 +175,21 @@ Data structures can broadly be classified as:
 <img width="700" alt="img-14" src="../../images/img-14.jpg" />
 
 
-## Linear Data Structures
+### Linear Data Structures
 
 In a **linear data structure**, elements are arranged in a sequence.
 
 Common examples:
 
-### Arrays
+#### Arrays
 
 Elements are organized using positions or indexes.
 
-### Linked Lists
+#### Linked Lists
 
 Elements are stored in nodes connected through links/references.
 
-### Stacks
+#### Stacks
 
 Follow:
 
@@ -200,7 +200,7 @@ Last In, First Out
 
 The most recently added element is handled first.
 
-### Queues
+#### Queues
 
 Follow:
 
@@ -213,7 +213,7 @@ The earliest added element is handled first.
 
 ---
 
-## Non-Linear Data Structures
+### Non-Linear Data Structures
 
 In a **non-linear data structure**, elements are not arranged as one simple sequence.
 
@@ -223,7 +223,7 @@ They may form:
 * Networks
 * Multiple relationships
 
-### Trees
+#### Trees
 
 A tree represents hierarchical relationships.
 
@@ -242,7 +242,7 @@ Applications include:
 * Searching
 * Priority-based processing
 
-### Graphs
+#### Graphs
 
 A graph consists of **vertices (nodes)** connected by **edges**.
 
@@ -257,7 +257,7 @@ Graphs can represent:
 
 ---
 
-# 7. Algorithm Analysis
+## 7. 🔬 Algorithm Analysis
 
 **Algorithm analysis** studies how an algorithm's resource requirements change as the input size increases.
 
@@ -279,11 +279,11 @@ Instead, we want to understand the **growth behavior of the algorithm itself**.
 
 ---
 
-# 8. Time Taken vs. Time Complexity
+## 8. ⏱️ Time Taken vs. Time Complexity
 
 These are related, but they are **not the same thing**.
 
-## Actual Time Taken
+### Actual Time Taken
 
 Actual execution time can depend on:
 
@@ -298,7 +298,7 @@ For example, the same algorithm might take different amounts of time on two diff
 
 ---
 
-## Time Complexity
+### Time Complexity
 
 **Time complexity describes how the amount of computational work grows as the input size `n` increases.**
 
@@ -329,7 +329,7 @@ So:
 
 ---
 
-# 9. Space Complexity
+## 9. 💾 Space Complexity
 
 **Space complexity describes how an algorithm's memory requirements grow as the input size `n` increases.**
 
@@ -373,7 +373,7 @@ Auxiliary Space = O(n)
 
 ---
 
-# 10. Asymptotic Analysis
+## 10. 📈 Asymptotic Analysis
 
 **Asymptotic analysis** studies how an algorithm behaves as the input size becomes very large.
 
@@ -407,7 +407,7 @@ For asymptotic analysis, we generally ignore:
 
 ---
 
-# 11. Big O Notation
+## 11. 📊 Big O Notation
 
 **Big O notation, `O(g(n))`, represents an asymptotic upper bound on growth.**
 
@@ -445,7 +445,7 @@ The two concepts should not be confused.
 
 ---
 
-## Simplifying Big O
+### Simplifying Big O
 
 Consider:
 
@@ -453,13 +453,13 @@ Consider:
 3n³ + 4n² + 5n + 6
 ```
 
-### Step 1 — Identify the dominant term
+#### Step 1 — Identify the dominant term
 
 ```text
 3n³
 ```
 
-### Step 2 — Ignore the constant multiplier
+#### Step 2 — Ignore the constant multiplier
 
 ```text
 n³
@@ -475,11 +475,11 @@ The lower-order terms do not determine the growth rate for very large `n`.
 
 ---
 
-# 12. Other Asymptotic Notations
+## 12. 🔣 Other Asymptotic Notations
 
 Big O is the most commonly encountered notation at this stage, but there are other useful bounds.
 
-## Big O — `O`
+### Big O — `O`
 
 Represents an **asymptotic upper bound**.
 
@@ -492,7 +492,7 @@ a constant multiple of g(n).
 
 ---
 
-## Big Omega — `Ω`
+### Big Omega — `Ω`
 
 Represents an **asymptotic lower bound**.
 
@@ -507,7 +507,7 @@ It should **not automatically be interpreted as "best case."**
 
 ---
 
-## Big Theta — `Θ`
+### Big Theta — `Θ`
 
 Represents an **asymptotically tight bound**.
 
@@ -527,7 +527,7 @@ f(n) and g(n) grow at the same asymptotic rate.
 
 ---
 
-## Little o — `o`
+### Little o — `o`
 
 Represents a **strict upper bound**.
 
@@ -547,7 +547,7 @@ n² = o(n³)
 
 ---
 
-## Little Omega — `ω`
+### Little Omega — `ω`
 
 Represents a **strict lower bound**.
 
@@ -563,11 +563,11 @@ then `f(n)` grows strictly faster than `g(n)`.
 
 ---
 
-# 13. Simplifying Complexity Expressions
+## 13. ✂️ Simplifying Complexity Expressions
 
 Two rules appear constantly in complexity analysis.
 
-## Rule 1 — Drop Constant Multipliers
+### Rule 1 — Drop Constant Multipliers
 
 ```text
 5n → O(n)
@@ -581,7 +581,7 @@ The constant multiplier does not change the growth class.
 
 ---
 
-## Rule 2 — Keep the Dominant Term
+### Rule 2 — Keep the Dominant Term
 
 ```text
 n² + n → O(n²)
@@ -599,7 +599,7 @@ The term that grows fastest dominates as `n` becomes large.
 
 ---
 
-# 14. Sequential Operations
+## 14. ➡️ Sequential Operations
 
 When separate operations happen **one after another**, their complexities are added.
 
@@ -649,7 +649,7 @@ O(n²)
 
 ---
 
-# 15. Nested Operations
+## 15. 🪆 Nested Operations
 
 When one operation is repeated inside another, the number of executions can multiply.
 
@@ -680,7 +680,7 @@ You must first determine how many times each part actually executes.
 
 ---
 
-# 16. A Variable-Step Example
+## 16. 🪜 A Variable-Step Example
 
 Consider an algorithm where:
 
@@ -725,7 +725,7 @@ O(n)
 
 ---
 
-# 17. Common Complexity Classes
+## 17. 🏷️ Common Complexity Classes
 
 A commonly encountered growth hierarchy is:
 
@@ -747,7 +747,7 @@ For sufficiently large `n`, each class generally grows faster than the one above
 
 ---
 
-## O(1) — Constant
+### O(1) — Constant
 
 The amount of work does not grow with the input size.
 
@@ -765,7 +765,7 @@ O(1)
 
 ---
 
-## O(log n) — Logarithmic
+### O(log n) — Logarithmic
 
 The amount of work grows logarithmically.
 
@@ -801,7 +801,7 @@ O(log n)
 
 ---
 
-## O(n) — Linear
+### O(n) — Linear
 
 The amount of work grows directly with `n`.
 
@@ -823,7 +823,7 @@ A linear search is a common example.
 
 ---
 
-## O(n log n) — Linearithmic
+### O(n log n) — Linearithmic
 
 A common complexity for efficient comparison-based sorting algorithms.
 
@@ -851,7 +851,7 @@ O(n log n)
 
 ---
 
-## O(n²) — Quadratic
+### O(n²) — Quadratic
 
 The amount of work grows approximately with the square of `n`.
 
@@ -879,7 +879,7 @@ Bubble sort is a common example with `O(n²)` worst-case time complexity.
 
 ---
 
-## O(2ⁿ) — Exponential
+### O(2ⁿ) — Exponential
 
 The amount of work can grow extremely quickly as `n` increases.
 
@@ -891,11 +891,11 @@ Such algorithms can become impractical even for moderately sized inputs.
 
 ---
 
-# 18. Worked Complexity Examples
+## 18. 🧪 Worked Complexity Examples
 
 The following examples focus on the **logic of the operation**, not programming syntax.
 
-## Example 1 — Constant
+### Example 1 — Constant
 
 An algorithm accesses one known element regardless of how many elements exist.
 
@@ -907,7 +907,7 @@ One fixed operation
 
 ---
 
-## Example 2 — Linear
+### Example 2 — Linear
 
 An algorithm checks every element once.
 
@@ -921,7 +921,7 @@ O(n)
 
 ---
 
-## Example 3 — Quadratic
+### Example 3 — Quadratic
 
 An algorithm compares every element with every other element using two full passes over the data.
 
@@ -935,7 +935,7 @@ O(n²)
 
 ---
 
-## Example 4 — Logarithmic
+### Example 4 — Logarithmic
 
 An algorithm repeatedly divides the remaining problem size by two.
 
@@ -957,7 +957,7 @@ O(log n)
 
 ---
 
-# 19. Space Complexity and Recursion
+## 19. 🔁 Space Complexity and Recursion
 
 Recursive algorithms can use additional memory because each active recursive call requires a **stack frame**.
 
@@ -995,7 +995,7 @@ It is not simply the total number of calls created throughout the entire executi
 
 ---
 
-# 20. Recurrence Relations
+## 20. 🧮 Recurrence Relations
 
 A **recurrence relation** describes the running time of a recursive algorithm in terms of smaller versions of the same problem.
 
@@ -1040,7 +1040,7 @@ Do not memorize formulas without understanding where the recurrence comes from.
 
 ---
 
-# 21. Best, Average, and Worst Case
+## 21. ⚖️ Best, Average, and Worst Case
 
 The same algorithm can behave differently depending on the input.
 
@@ -1086,7 +1086,7 @@ For example, an algorithm's worst-case complexity can be described using Big O, 
 
 ---
 
-# 22. Big O Summary
+## 22. 📋 Big O Summary
 
 | Complexity   | Growth       | Typical Example                       |
 | ------------ | ------------ | ------------------------------------- |
@@ -1107,7 +1107,7 @@ This represents **growth rate**, not exact execution time.
 
 ---
 
-# Key Takeaways
+## 🔑 Key Takeaways
 
 * **DSA** stands for Data Structures and Algorithms.
 * Data structures organize and store data.
@@ -1130,3 +1130,7 @@ This represents **growth rate**, not exact execution time.
 * Recurrence relations describe the growth of recursive algorithms.
 * Best, average, and worst case are different concepts from asymptotic notation.
 * **Complexity describes growth, not stopwatch time.**
+
+---
+
+⬅️ **Previous:** [Chapter 2 — Flow of Program](../../02-flow-of-program/2.1-notes/) &nbsp;|&nbsp; 🏠 [Home](../../README.md) &nbsp;|&nbsp; **Next:** [Chapter 4 — Introduction to Java](../../04-intro-to-java/4.1-notes/) ➡️

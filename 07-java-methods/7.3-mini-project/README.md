@@ -1,8 +1,10 @@
 # 🛠️ Mini Project — Number Toolkit
 
-## 🎯 Overview
+## 🎯 Goal
 
 Build a console-based Java program that uses reusable methods to perform number-related operations. Instead of placing every algorithm directly inside `main()`, separate each operation into a method.
+
+It uses concepts from chapters 1 to 7. The input-validation pattern comes from the chapter 6 calculator, and one plain `int[]` array is used to hold the user's numbers (arrays are covered fully in chapter 8).
 
 ## ✨ Features
 
@@ -15,15 +17,17 @@ Build a console-based Java program that uses reusable methods to perform number-
 
 ## 🧠 Concepts Practiced
 
-| Concept | Application |
-|---|---|
-| Methods and return types | Each operation has a dedicated method |
-| Parameters and arguments | Pass numbers into operations |
-| `boolean` return values | Prime and Armstrong checks |
-| Varargs | Add a variable number of integers |
-| Overloading | Sum two integers or accept varargs |
-| `switch` and loops | Menu selection and repetition |
-| Scope | Keep temporary variables local to their methods |
+| Concept | Application | Chapter |
+|---|---|---|
+| Methods and return types | Each operation has a dedicated method | 7 |
+| Parameters and arguments | Pass numbers into operations | 7 |
+| `boolean` return values | Prime and Armstrong checks | 7 |
+| Varargs | Add a variable number of integers | 7 |
+| Overloading | Sum two integers or accept varargs | 7 |
+| Scope | Keep temporary variables local to their methods | 7 |
+| `switch`, `do-while`, `for` | Menu selection and repetition | 6 |
+| `hasNextInt()` validation | Reject bad input without crashing | 6 (calculator project) |
+| Basic `int[]` array | Hold the typed numbers so they can be passed to the varargs method | 7 (varargs), full coverage in 8 |
 
 ## ▶️ How to Run
 
@@ -61,6 +65,7 @@ Toolkit closed.
 - `isArmstrong()` is deliberately limited to three-digit positive integers.
 - `sum(int... values)` accepts zero or more integer arguments.
 - Invalid numeric input is handled without terminating the program unexpectedly.
+- A plain `int[] values` collects the numbers the user types, then `sum(values)` passes the array to the varargs method `sum(int... values)`. Arrays are only touched here because varargs are arrays underneath. Chapter 8 covers them properly.
 
 ## 🚀 Possible Extensions
 

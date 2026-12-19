@@ -16,7 +16,7 @@ It uses standard symbols to show:
 
 ---
 
-## Flowchart Symbols
+### Flowchart Symbols
 
 | Symbol             | Shape         | Purpose                                                            |
 | ------------------ | ------------- | ------------------------------------------------------------------ |
@@ -26,15 +26,15 @@ It uses standard symbols to show:
 | **Decision**       | Diamond       | Represents a condition with branches such as Yes/No or True/False. |
 | **Flow Line**      | Arrow         | Shows the direction in which the algorithm proceeds.               |
 
-### Basic Flowchart Structure
+#### Basic Flowchart Structure
 
 <img width="700" alt="img-9" src="../../images/img-9.jpg" />
 
 ---
 
-## Flowchart Example — Salary Bonus
+### Flowchart Example — Salary Bonus
 
-### Problem
+#### Problem
 
 Take a salary as input.
 
@@ -42,13 +42,13 @@ Take a salary as input.
 * Otherwise, add a `1,000` bonus.
 * Display the resulting salary.
 
-### Flowchart
+#### Flowchart
 
 <img width="700" alt="img-10" src="../../images/img-10.jpg" />
 
 ---
 
-## Flowchart Example — Prime Number Check
+### Flowchart Example — Prime Number Check
 
 A **prime number** is a number greater than `1` that is divisible only by `1` and itself.
 
@@ -58,9 +58,9 @@ A basic prime-checking algorithm tests possible divisors from `2` up to `N - 1`.
 
 ---
 
-# 2. 📝 Pseudocode
+## 2. 📝 Pseudocode
 
-## What is Pseudocode?
+### What is Pseudocode?
 
 **Pseudocode** is a human-readable way of describing an algorithm without following the exact syntax of a programming language.
 
@@ -70,7 +70,7 @@ Pseudocode can be converted into an actual programming language later.
 
 ---
 
-## Formal Pseudocode Conventions
+### Formal Pseudocode Conventions
 
 For this course, formal algorithms generally follow these conventions:
 
@@ -89,7 +89,7 @@ For this course, formal algorithms generally follow these conventions:
 
 ---
 
-## Pseudocode Example — Salary Bonus
+### Pseudocode Example — Salary Bonus
 
 ```text
 Step-1  Start
@@ -103,7 +103,7 @@ Step-7  EXIT
 
 ---
 
-## Pseudocode Example — Basic Prime Check
+### Pseudocode Example — Basic Prime Check
 
 ```text
 Step-1  Start
@@ -121,13 +121,13 @@ The exact wording of formal algorithms may vary slightly depending on the textbo
 
 ---
 
-# 3. ⚡ Optimizing the Prime Number Check
+## 3. ⚡ Optimizing the Prime Number Check
 
 The basic prime-checking algorithm may perform many unnecessary checks.
 
 We can reduce the work by observing how factors occur in pairs.
 
-## Factor Observation
+### Factor Observation
 
 Consider `36`:
 
@@ -151,7 +151,7 @@ Therefore, if no divisor is found up to `√N`, there is no need to continue che
 
 ---
 
-## Optimization Rule
+### Optimization Rule
 
 Instead of checking:
 
@@ -173,9 +173,9 @@ This is equivalent to checking up to `√N`, without needing to calculate the sq
 
 ---
 
-## Example — N = 17
+### Example — N = 17
 
-### Basic approach
+#### Basic approach
 
 Potential divisors:
 
@@ -185,7 +185,7 @@ Potential divisors:
 
 That is **15 checks**.
 
-### Optimized approach
+#### Optimized approach
 
 Check while:
 
@@ -206,7 +206,7 @@ Only **3 divisibility checks** are required.
 
 ---
 
-## Example — Large N
+### Example — Large N
 
 For:
 
@@ -226,7 +226,7 @@ This illustrates why choosing a better algorithm matters as input size increases
 
 ---
 
-# 4. Optimized Prime Check — Formal Pseudocode
+## 4. 📐 Optimized Prime Check — Formal Pseudocode
 
 ```text
 Step-1  Start
@@ -242,11 +242,11 @@ Step-9  EXIT
 
 ---
 
-# 5. 🔍 Dry Run — Optimized Prime Check
+## 5. 🔍 Dry Run — Optimized Prime Check
 
 A **dry run** means manually tracing an algorithm step by step using a specific input.
 
-## Example — N = 36
+### Example — N = 36
 
 Initial values:
 
@@ -283,7 +283,7 @@ The algorithm stops as soon as a divisor is found.
 
 ---
 
-## Example — N = 17
+### Example — N = 17
 
 Initial values:
 
@@ -292,7 +292,7 @@ N = 17
 C = 2
 ```
 
-### Step 1
+#### Step 1
 
 ```text
 2 × 2 <= 17
@@ -305,7 +305,7 @@ C = 2
 C := 3
 ```
 
-### Step 2
+#### Step 2
 
 ```text
 3 × 3 <= 17
@@ -318,7 +318,7 @@ C := 3
 C := 4
 ```
 
-### Step 3
+#### Step 3
 
 ```text
 4 × 4 <= 17
@@ -331,7 +331,7 @@ C := 4
 C := 5
 ```
 
-### Step 4
+#### Step 4
 
 ```text
 5 × 5 <= 17
@@ -350,7 +350,7 @@ EXIT
 
 ---
 
-# 6. ⏱️ Basic vs. Optimized Prime Check
+## 6. ⏱️ Basic vs. Optimized Prime Check
 
 | Algorithm             | Worst-Case Time | Main Idea                                  |
 | --------------------- | --------------: | ------------------------------------------ |
@@ -363,7 +363,7 @@ The optimized algorithm performs substantially fewer checks as `N` becomes large
 
 ---
 
-# 📌 Key Takeaways
+## 🔑 Key Takeaways
 
 * **Flowcharts** represent algorithms visually using standard symbols.
 * **Pseudocode** describes algorithm logic without programming-language syntax.
@@ -374,3 +374,7 @@ The optimized algorithm performs substantially fewer checks as `N` becomes large
 * The basic prime check has **O(N)** worst-case time.
 * The optimized version has **O(√N)** worst-case time.
 * A **dry run** traces an algorithm manually for a specific input.
+
+---
+
+⬅️ **Previous:** [Chapter 1 — Introduction to Programming](../../01-intro-to-programming/1.1-notes/) &nbsp;|&nbsp; 🏠 [Home](../../README.md) &nbsp;|&nbsp; **Next:** [Chapter 3 — Introduction to DSA](../../03-intro-to-dsa/3.1-notes/) ➡️

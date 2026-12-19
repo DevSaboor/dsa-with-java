@@ -1,4 +1,4 @@
-# ☕ Assignment — Introduction to Java
+# 📝 Assignment — Introduction to Java
 
 This assignment checks your understanding of Java's execution model, platform independence, Java architecture, and development environment.
 
@@ -6,7 +6,7 @@ This assignment checks your understanding of Java's execution model, platform in
 
 ---
 
-## Exercise 1 — Programming Languages
+## Q1. 🗣️ Programming Languages
 
 ### Questions
 
@@ -25,7 +25,7 @@ This assignment checks your understanding of Java's execution model, platform in
 
 ---
 
-# Exercise 2 — Source Code to Execution
+## Q2. 🚀 Source Code to Execution
 
 Complete the sequence:
 
@@ -65,7 +65,7 @@ Machine-specific execution
 
 ---
 
-# Exercise 3 — Source Code, Bytecode & Machine Code
+## Q3. 🧬 Source Code, Bytecode & Machine Code
 
 Explain the difference between:
 
@@ -102,7 +102,7 @@ Native Execution
 
 ---
 
-# Exercise 4 — Why Is Java Platform Independent?
+## Q4. 🌍 Why Is Java Platform Independent?
 
 ### Question
 
@@ -127,7 +127,7 @@ The JVM itself is platform-dependent because it must interact with the specific 
 
 ---
 
-# Exercise 5 — JDK, JRE, JVM & JIT
+## Q5. 🧰 JDK, JRE, JVM & JIT
 
 Match each term with its main responsibility.
 
@@ -152,7 +152,7 @@ Match each term with its main responsibility.
 
 ---
 
-# Exercise 6 — Explain the Difference
+## Q6. 🆚 Explain the Difference
 
 Explain the difference between:
 
@@ -199,7 +199,7 @@ Bytecode → Optimized Native Code
 
 ---
 
-# Exercise 7 — Compile Time vs. Runtime
+## Q7. ⏳ Compile Time vs. Runtime
 
 Complete the table.
 
@@ -220,7 +220,7 @@ Complete the table.
 
 ---
 
-# Exercise 8 — JVM Execution
+## Q8. 🏃 JVM Execution
 
 Put these stages in a reasonable simplified order:
 
@@ -250,7 +250,7 @@ The actual JVM architecture contains additional details, but this is an appropri
 
 ---
 
-# Exercise 9 — Garbage Collection
+## Q9. ♻️ Garbage Collection
 
 ### Question
 
@@ -281,7 +281,7 @@ Memory may eventually be reclaimed
 
 ---
 
-# Exercise 10 — Stack vs. Heap
+## Q10. 🧠 Stack vs. Heap
 
 ### Question
 
@@ -317,7 +317,7 @@ This is a simplified conceptual model rather than a complete description of ever
 
 ---
 
-# Exercise 11 — Setup Check
+## Q11. ✅ Setup Check
 
 Before moving to the next chapter, verify that your Java development environment is ready.
 
@@ -371,7 +371,7 @@ Use your **actual installed versions** rather than copying the example.
 
 ---
 
-# Exercise 12 — Explain Java in Your Own Words
+## Q12. 💬 Explain Java in Your Own Words
 
 Without looking at the notes, explain the following flow in 4–6 sentences:
 

@@ -19,7 +19,7 @@ This assignment is designed to make you actually use the concepts from the chapt
 
 ---
 
-## Rules
+## 📌 Instructions
 
 1. Attempt each question before opening its answer.
 2. Use Java for programming exercises.
@@ -28,7 +28,7 @@ This assignment is designed to make you actually use the concepts from the chapt
 
 ---
 
-# 1. 🔄 Java Execution
+## Q1. 🔄 Java Execution
 
 ### Question
 
@@ -79,7 +79,7 @@ The JVM loads and executes that bytecode, using interpretation and/or JIT compil
 
 ---
 
-# 2. 🧱 Program Structure
+## Q2. 🧱 Program Structure
 
 Consider:
 
@@ -112,7 +112,7 @@ Identify:
 
 ---
 
-# 3. 🏷️ Identifier or Literal?
+## Q3. 🏷️ Identifier or Literal?
 
 Classify each item as an **identifier** or **literal**:
 
@@ -145,7 +145,7 @@ rollNumber
 
 ---
 
-# 4. 🧮 Choose the Data Type
+## Q4. 🧮 Choose the Data Type
 
 Choose a suitable primitive type for each:
 
@@ -176,7 +176,7 @@ The choice can depend on the actual range and requirements, but these are reason
 
 ---
 
-# 5. ⌨️ Scanner Practice
+## Q5. ⌨️ Scanner Practice
 
 Write a Java program that asks the user for:
 
@@ -204,7 +204,7 @@ Marks: <marks>
 
 ---
 
-# 6. ⚠️ Find the Bug
+## Q6. ⚠️ Find the Bug
 
 What is wrong with this code?
 
@@ -246,7 +246,7 @@ The first `nextLine()` consumes the leftover newline.
 
 ---
 
-# 7. 🔄 Widening or Narrowing?
+## Q7. 🔄 Widening or Narrowing?
 
 Classify each conversion:
 
@@ -296,7 +296,7 @@ B and D require explicit casting.
 
 ---
 
-# 8. 💥 Casting and Truncation
+## Q8. 💥 Casting and Truncation
 
 What is the value of:
 
@@ -321,7 +321,7 @@ It does not round `67.89` to `68`.
 
 ---
 
-# 9. 🧠 Predict the Type
+## Q9. 🧠 Predict the Type
 
 Consider:
 
@@ -355,7 +355,7 @@ Therefore, `result` is an `int`.
 
 ---
 
-# 10. 🔢 Casting Overflow
+## Q10. 🔢 Casting Overflow
 
 Predict the output:
 
@@ -391,7 +391,7 @@ Output:
 
 ---
 
-# 11. 🔀 Condition Practice
+## Q11. 🔀 Condition Practice
 
 Write a program that asks for your marks and prints:
 
@@ -420,7 +420,7 @@ Use `if`, `else if`, and `else`.
 
 ---
 
-# 12. 🔁 Loop Practice
+## Q12. 🔁 Loop Practice
 
 Write a `while` loop that prints:
 
@@ -436,7 +436,7 @@ Then write the same program using a `for` loop.
 
 ---
 
-# 13. 🧮 Sum of Numbers
+## Q13. 🧮 Sum of Numbers
 
 Write a program that:
 
@@ -456,7 +456,7 @@ Sum = 42
 
 ---
 
-# 14. 🌡️ Temperature Converter
+## Q14. 🌡️ Temperature Converter
 
 Write a program that asks for Celsius and converts it to Fahrenheit.
 
@@ -478,7 +478,7 @@ Use a suitable floating-point type.
 
 ---
 
-# 15. 🛠️ Mini-Project Planning
+## Q15. 🛠️ Mini-Project Planning
 
 Before writing the Multi-Converter project, create its algorithm in plain English or pseudocode.
 
@@ -527,7 +527,7 @@ Then implement it in Java.
 
 ---
 
-# 16. 🐛 Debugging Exercise
+## Q16. 🐛 Debugging Exercise
 
 Imagine the following values during a loop:
 
@@ -553,7 +553,7 @@ The goal is to practice thinking like a debugger rather than simply reading the 
 
 ---
 
-# 17. 🧠 Conceptual Challenge
+## Q17. 🧠 Conceptual Challenge
 
 Explain the difference between:
 

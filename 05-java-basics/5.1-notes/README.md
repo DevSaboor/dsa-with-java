@@ -70,7 +70,7 @@ The source code does not need to be rewritten for every operating system.
 
 ---
 
-# 2. 🧱 Structure of a Java Program
+## 2. 🧱 Structure of a Java Program
 
 A basic standalone Java application contains a class and an entry-point method.
 
@@ -86,7 +86,7 @@ Don't try to memorize every keyword yet. Understand what each part is doing.
 
 ---
 
-## `public class Main`
+### `public class Main`
 
 This declares a class named `Main`.
 
@@ -112,7 +112,7 @@ public class Student
 
 ---
 
-## `public static void main(String[] args)`
+### `public static void main(String[] args)`
 
 This is the standard entry point for a Java application.
 
@@ -134,7 +134,7 @@ main() = where a normal Java application starts execution
 
 ---
 
-# 3. 📤 Output in Java
+## 3. 📤 Output in Java
 
 Java commonly uses `System.out` for console output.
 
@@ -178,7 +178,7 @@ print()   → print only
 
 ---
 
-# 4. 📦 Packages and Imports
+## 4. 📦 Packages and Imports
 
 ### Package
 
@@ -221,7 +221,7 @@ This makes the `Scanner` class available to the program.
 
 ---
 
-# 5. 🧮 Data Types
+## 5. 🧮 Data Types
 
 Java is **strongly typed**.
 
@@ -243,7 +243,7 @@ The type determines what kind of value the variable is intended to hold and what
 
 ---
 
-# 6. 🔢 Primitive Data Types
+## 6. 🔢 Primitive Data Types
 
 Java has eight primitive data types.
 
@@ -277,7 +277,7 @@ boolean
 
 ---
 
-# 7. 🔢 Integer Types
+## 7. 🔢 Integer Types
 
 ### `byte`
 
@@ -330,7 +330,7 @@ The `L` suffix tells Java that the literal is a `long`.
 
 ---
 
-# 8. 💧 Floating-Point Types
+## 8. 💧 Floating-Point Types
 
 Java provides:
 
@@ -363,7 +363,7 @@ For most ordinary decimal calculations, `double` is preferred.
 
 ---
 
-# 9. 🔤 `char`
+## 9. 🔤 `char`
 
 A `char` stores a single UTF-16 code unit.
 
@@ -398,7 +398,7 @@ This allows Java programs to work with many writing systems.
 
 ---
 
-# 10. ✅ `boolean`
+## 10. ✅ `boolean`
 
 A boolean represents one of two logical values:
 
@@ -424,7 +424,7 @@ if (passed) {
 
 ---
 
-# 11. 🏷️ Identifiers vs Literals
+## 11. 🏷️ Identifiers vs Literals
 
 These two terms are easy to confuse.
 
@@ -469,7 +469,7 @@ marks → identifier
 
 ---
 
-# 12. 👀 Numeric Literal Readability
+## 12. 👀 Numeric Literal Readability
 
 Large numbers can become difficult to read.
 
@@ -492,7 +492,7 @@ Both represent the same numeric value.
 
 ---
 
-# 13. ⌨️ Taking Input with `Scanner`
+## 13. ⌨️ Taking Input with `Scanner`
 
 Java's `Scanner` class can read input from the keyboard.
 
@@ -522,9 +522,9 @@ Your variable
 
 ---
 
-## Common Scanner Methods
+### Common Scanner Methods
 
-### `nextInt()`
+#### `nextInt()`
 
 Reads an integer.
 
@@ -532,7 +532,7 @@ Reads an integer.
 int marks = input.nextInt();
 ```
 
-### `nextFloat()`
+#### `nextFloat()`
 
 Reads a float.
 
@@ -540,7 +540,7 @@ Reads a float.
 float temperature = input.nextFloat();
 ```
 
-### `nextDouble()`
+#### `nextDouble()`
 
 Reads a double.
 
@@ -548,7 +548,7 @@ Reads a double.
 double price = input.nextDouble();
 ```
 
-### `next()`
+#### `next()`
 
 Reads the next token.
 
@@ -570,7 +570,7 @@ reads only:
 Abdul
 ```
 
-### `nextLine()`
+#### `nextLine()`
 
 Reads the remaining text on the current line.
 
@@ -582,7 +582,7 @@ String name = input.nextLine();
 
 ---
 
-# 14. ⚠️ The `nextInt()` + `nextLine()` Trap
+## 14. ⚠️ The `nextInt()` + `nextLine()` Trap
 
 A common beginner problem:
 
@@ -610,7 +610,7 @@ This is one of those bugs that looks random until you understand what `Scanner` 
 
 ---
 
-# 15. 🔄 Type Conversion
+## 15. 🔄 Type Conversion
 
 Sometimes a value needs to be converted from one data type to another.
 
@@ -628,7 +628,7 @@ Usually requires explicit casting
 
 ---
 
-# 16. ➡️ Widening Conversion
+## 16. ➡️ Widening Conversion
 
 Widening means converting a value to a type that can represent a broader range of values.
 
@@ -666,7 +666,7 @@ Widening conversion
 
 ---
 
-# 17. ⬅️ Narrowing Conversion
+## 17. ⬅️ Narrowing Conversion
 
 Narrowing converts a value into a type with a more limited range or precision.
 
@@ -701,7 +701,7 @@ int number = (int) 67.89;
 
 ---
 
-# 18. 💥 Overflow During Narrowing
+## 18. 💥 Overflow During Narrowing
 
 Suppose an integer is converted to `byte`:
 
@@ -733,7 +733,7 @@ This is **overflow/wrapping**, not ordinary rounding.
 
 ---
 
-# 19. 📈 Type Promotion in Expressions
+## 19. 📈 Type Promotion in Expressions
 
 Java applies promotion rules when performing arithmetic.
 
@@ -768,7 +768,7 @@ because the expression produces an `int`.
 
 ---
 
-## Larger Types
+### Larger Types
 
 If an expression contains a wider floating-point type, the other operands may be promoted accordingly.
 
@@ -792,7 +792,7 @@ This is a useful mental model for arithmetic promotion, but actual conversion ru
 
 ---
 
-# 20. 🧠 Example of Promotion
+## 20. 🧠 Example of Promotion
 
 Consider:
 
@@ -847,7 +847,7 @@ Understand that Java determines a common type for arithmetic expressions through
 
 ---
 
-# 21. 🔀 Basic Conditions
+## 21. 🔀 Basic Conditions
 
 Java uses `if` and `else` for decisions.
 
@@ -879,7 +879,7 @@ true / false
 
 ---
 
-# 22. 🔁 `while` Loop
+## 22. 🔁 `while` Loop
 
 A `while` loop is useful when you don't necessarily know the number of repetitions beforehand.
 
@@ -908,7 +908,7 @@ Execution:
 
 ---
 
-# 23. 🔂 `for` Loop
+## 23. 🔂 `for` Loop
 
 A `for` loop is convenient when the loop follows a clear initialization → condition → update pattern.
 
@@ -936,7 +936,7 @@ initialization
 
 ---
 
-# 24. `while` vs `for`
+## 24. ⚖️ `while` vs `for`
 
 | `while`                                              | `for`                                                                 |
 | ---------------------------------------------------- | --------------------------------------------------------------------- |
@@ -950,11 +950,11 @@ Choose the one that expresses the logic clearly.
 
 ---
 
-# 25. 🧪 Small Practical Programs
+## 25. 🧪 Small Practical Programs
 
 The following programs combine the concepts from this chapter.
 
-## Sum of Two Numbers
+### Sum of Two Numbers
 
 The basic flow is:
 
@@ -978,7 +978,7 @@ The important concepts are:
 
 ---
 
-## Celsius → Fahrenheit
+### Celsius → Fahrenheit
 
 Formula:
 
@@ -997,7 +997,7 @@ For decimal calculations, be careful about the types used in the expression.
 
 ---
 
-# 26. 🐛 Debugging Java in VS Code
+## 26. 🐛 Debugging Java in VS Code
 
 Debugging lets you pause a program and inspect what is happening instead of guessing.
 
@@ -1013,7 +1013,7 @@ You can place one beside a line of code.
 
 ---
 
-## Step Over
+### Step Over
 
 Executes the current line and moves to the next line without entering a called method.
 
@@ -1035,7 +1035,7 @@ F10
 
 ---
 
-## Step Into
+### Step Into
 
 If the current line calls another method, Step Into enters that method.
 
@@ -1047,13 +1047,13 @@ F11
 
 ---
 
-## Continue / Resume
+### Continue / Resume
 
 Continues execution until another breakpoint is reached or the program finishes.
 
 ---
 
-## Variables
+### Variables
 
 The debugger can show the current values of variables.
 
@@ -1069,7 +1069,7 @@ This is extremely useful for understanding loops and tracking where your logic c
 
 ---
 
-# 📌 Key Takeaways
+## 🔑 Key Takeaways
 
 * Java source code is compiled into bytecode, which is executed by the JVM.
 * `public class Main` defines a class; a `public` class normally requires the matching filename.
@@ -1090,3 +1090,7 @@ This is extremely useful for understanding loops and tracking where your logic c
 * `if/else` handles decisions.
 * `while` and `for` handle repetition.
 * Debuggers allow you to inspect program state instead of relying on `System.out.println()` everywhere.
+
+---
+
+⬅️ **Previous:** [Chapter 4 — Introduction to Java](../../04-intro-to-java/4.1-notes/) &nbsp;|&nbsp; 🏠 [Home](../../README.md) &nbsp;|&nbsp; **Next:** [Chapter 6 — Java Control Flow](../../06-java-control-flow/6.1-notes/) ➡️

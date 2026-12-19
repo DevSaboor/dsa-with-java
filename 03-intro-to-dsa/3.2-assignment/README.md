@@ -1,9 +1,9 @@
-# 🧠 Assignment — Introduction to DSA, Time & Space Complexity
+# 📝 Assignment — Introduction to DSA, Time & Space Complexity
 
 This assignment focuses on data structures, algorithms, complexity analysis, Big O, and basic recursion-space concepts.
 ---
 
-## Exercise 1 — Data Structures & Algorithms
+## Q1. 🗂️ Data Structures & Algorithms
 
 ### Questions
 
@@ -54,7 +54,7 @@ Any three of the following:
 
 ---
 
-## Exercise 2 — Time vs. Space Complexity
+## Q2. ⏱️ Time vs. Space Complexity
 
 ### Questions
 
@@ -100,7 +100,7 @@ O(n)
 
 ---
 
-## Exercise 3 — Simplify the Complexity
+## Q3. ✂️ Simplify the Complexity
 
 ### Question
 
@@ -170,7 +170,7 @@ The general rules are:
 
 ---
 
-## Exercise 4 — Identify the Complexity
+## Q4. 🔎 Identify the Complexity
 
 Determine the time complexity of each situation.
 
@@ -233,7 +233,7 @@ The problem size is repeatedly divided by 2.
 
 ---
 
-## Exercise 5 — Sequential Operations
+## Q5. ➡️ Sequential Operations
 
 An algorithm performs two tasks one after another:
 
@@ -284,7 +284,7 @@ O(n²)
 
 ---
 
-## Exercise 6 — Nested Operations
+## Q6. 🪆 Nested Operations
 
 An algorithm has the following structure:
 
@@ -320,7 +320,7 @@ O(n²)
 
 ---
 
-## Exercise 7 — Variable Step Size
+## Q7. 🪜 Variable Step Size
 
 Consider an algorithm where:
 
@@ -374,7 +374,7 @@ The important lesson is that nested operations do not automatically mean `O(n²)
 
 ---
 
-## Exercise 8 — Asymptotic Notation
+## Q8. 🔣 Asymptotic Notation
 
 Answer briefly:
 
@@ -397,7 +397,7 @@ Answer briefly:
 
 ---
 
-## Exercise 9 — Recursion and Space
+## Q9. 🔁 Recursion and Space
 
 Imagine an algorithm that repeatedly calls itself with a problem that is one unit smaller each time:
 
@@ -444,7 +444,7 @@ The space complexity comes from the **maximum recursion depth**, not simply the 
 
 ---
 
-## Exercise 10 — Complexity Identification
+## Q10. 🏷️ Complexity Identification
 
 Match each situation with its most appropriate complexity.
 
@@ -473,7 +473,7 @@ Match each situation with its most appropriate complexity.
 
 ---
 
-## Exercise 11 — Best, Average, and Worst Case
+## Q11. ⚖️ Best, Average, and Worst Case
 
 Suppose an algorithm searches for a particular value in a collection of `n` elements.
 

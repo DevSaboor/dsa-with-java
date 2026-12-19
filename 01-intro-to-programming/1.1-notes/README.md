@@ -1,8 +1,8 @@
-# Introduction to Programming, Language Types & Memory Management
+# 💻 Introduction to Programming, Language Types & Memory Management
 
 ---
 
-## What is Programming?
+## 1. 💡 What is Programming?
 
 Computers ultimately execute instructions as machine-level operations represented in binary (`0`s and `1`s).
 
@@ -14,7 +14,7 @@ Writing programs directly in binary would be extremely difficult for humans, so 
 
 ---
 
-## Types of Programming Languages (Paradigms)
+## 2. 🧬 Types of Programming Languages (Paradigms)
 
 A **programming paradigm** is a style or approach used to structure programs.
 
@@ -89,7 +89,7 @@ Java, C++, and Python support object-oriented programming.
 
 ---
 
-## Static vs. Dynamic Typing
+## 3. ⚖️ Static vs. Dynamic Typing
 
 Programming languages differ in **when type information is checked**.
 
@@ -128,7 +128,7 @@ The variable can refer to values of different types at different points during e
 
 ---
 
-## Stack and Heap Memory
+## 4. 🗄️ Stack and Heap Memory
 
 During program execution, memory is commonly discussed in terms of areas such as **Stack Memory** and **Heap Memory**.
 
@@ -177,7 +177,7 @@ The reference stored by `a` allows the program to access the array object.
 
 ---
 
-## Multiple References to the Same Object
+## 5. 🔗 Multiple References to the Same Object
 
 More than one reference variable can refer to the same object.
 
@@ -194,7 +194,7 @@ Both `a` and `b` refer to the **same array object**.
 
 ---
 
-## Object Mutation
+## 6. 🧪 Object Mutation
 
 Because both variables refer to the same object, modifying the object through one reference is visible through the other reference.
 
@@ -232,7 +232,7 @@ The variables do not contain two separate copies of the array.
 
 ---
 
-## Reassignment and Garbage Collection
+## 7. ♻️ Reassignment and Garbage Collection
 
 Consider:
 
@@ -255,7 +255,7 @@ Java's **Garbage Collector (GC)** can eventually reclaim the memory occupied by 
 
 ---
 
-## Key Takeaways
+## 🔑 Key Takeaways
 
 * Programming is the process of giving a computer instructions through a programming language.
 * A programming paradigm describes a style of organizing and writing programs.
@@ -267,3 +267,7 @@ Java's **Garbage Collector (GC)** can eventually reclaim the memory occupied by 
 * Multiple reference variables can refer to the same object.
 * Mutating a shared object affects what is observed through all references to that object.
 * Java's Garbage Collector can reclaim objects that are no longer reachable.
+
+---
+
+🏠 [Home](../../README.md) &nbsp;|&nbsp; **Next:** [Chapter 2 — Flow of Program](../../02-flow-of-program/2.1-notes/) ➡️

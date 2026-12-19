@@ -60,6 +60,21 @@ When `sum(5, 8)` is called, the values `5` and `8` are passed to the parameters 
 - **Argument:** A value or expression supplied when calling the method, such as `5` or `8`.
 - **Method call/invocation:** The act of executing a method by calling it.
 
+### 🗺️ Visual: Anatomy of a Method
+
+```text
+static int add(int a, int b) {
+│      │   │   └─────┬─────┘
+│      │   │         └── parameters (the inputs)
+│      │   └──────────── method name
+│      └──────────────── return type
+└─────────────────────── modifier
+
+    return a + b;         ← body: the work, plus the value handed back
+}
+```
+
+
 ## 3. ↩️ Return Types and `void`
 
 A method's return type describes the kind of result it can provide to its caller.
@@ -149,6 +164,19 @@ double result = half(5); // Valid
 ```
 
 A compatible value may be returned through permitted conversions. Do not assume that every numeric conversion is exact; for example, converting an `int` to `float` can lose precision.
+
+### 🗺️ Visual: What Happens During a Method Call
+
+```mermaid
+sequenceDiagram
+    participant M as "main()"
+    participant S as "add(a, b)"
+    M->>S: "add(3, 4) — arguments are copied in"
+    Note over S: "a = 3, b = 4, so a + b = 7"
+    S-->>M: "return 7"
+    Note over M: "main() continues using the returned value"
+```
+
 
 ## 4. 🏷️ Static and Instance Methods
 
@@ -281,6 +309,40 @@ public static void main(String[] args) {
 
 Reassigning `name` does not change `original`. This is not an exception to pass-by-value; it follows the same reference-copy rule.
 
+### 🗺️ Visual: Copies, References, and What the Caller Sees
+
+**Primitive: the method gets a copy**
+
+```text
+main()                      change(int number)
+┌─────────────┐             ┌──────────────┐
+│ value = 10  │ ── copy ──► │ number = 10  │
+└─────────────┘             └──────────────┘
+                             number = 99    ← changes only the copy
+
+Back in main(): value is still 10
+```
+
+**Array, changing an element: both names point to one array**
+
+```text
+changeFirst(values)  →  numbers[0] = 99
+
+   values  ──┐
+             ├──►  [ 99 | 3 | 5 ]     one array, two names,
+   numbers ──┘                        so main() sees the 99
+```
+
+**Array, reassigning the parameter: only the local name moves**
+
+```text
+replace(values)  →  numbers = new int[]{7, 8, 9}
+
+   values  ─────────►  [ 1 | 2 | 3 ]    main()'s variable still points here
+   numbers ─────────►  [ 7 | 8 | 9 ]    only the local copy moved
+```
+
+
 ### Summary
 
 | Operation inside method | Effect on caller |
@@ -356,6 +418,21 @@ for (int i = 0; i < 3; i++) {
 ```
 
 The variable `i`, declared in the `for` header, is scoped to that loop statement. A variable declared inside a loop body is likewise limited to its declaring block.
+
+### 🗺️ Visual: Which Variables Are Visible Where
+
+```text
+┌─ method ─────────────────────────────────────────┐
+│  total                                           │
+│  ┌─ for loop ─────────────────────────────────┐  │
+│  │  i, square   (and total is still visible)  │  │
+│  └────────────────────────────────────────────┘  │
+│  after the loop: only total is visible           │
+└──────────────────────────────────────────────────┘
+```
+
+A variable lives from the line where it is declared to the closing brace of the block it was declared in.
+
 
 ## 7. 👥 Shadowing
 
@@ -509,6 +586,22 @@ static void display(int value) { }
 // static void display(int number) { }
 ```
 
+### 🗺️ Visual: How Java Picks an Overload
+
+```mermaid
+flowchart TD
+    A(["Method call, e.g. sum(3, 4)"]) --> B{"Any method with that name and a matching argument count?"}
+    B -- "No" --> X["Compile-time error"]
+    B -- "Yes" --> C{"Exact types, or a widening conversion like int to double?"}
+    C -- "Yes" --> D["That overload is chosen"]
+    C -- "No" --> E{"Does a varargs overload fit?"}
+    E -- "Yes" --> F["The varargs overload is chosen"]
+    E -- "No" --> X
+```
+
+Varargs overloads are tried **last**. (Java also tries boxing between the last two steps. You will meet that later.)
+
+
 ## 10. ⚙️ Method-Based Algorithms
 
 Methods make algorithms reusable and easier to test independently.
@@ -605,3 +698,7 @@ for (int n = 100; n <= 999; n++) {
 - Varargs accept a variable number of arguments through an array.
 - Overloading uses different parameter lists, not merely different return types.
 - Small methods make algorithms easier to reuse, debug, and test.
+
+---
+
+⬅️ **Previous:** [Chapter 6 — Java Control Flow](../../06-java-control-flow/6.1-notes/) &nbsp;|&nbsp; 🏠 [Home](../../README.md) &nbsp;|&nbsp; **Next:** Chapter 8 — Arrays *(coming soon)* ➡️

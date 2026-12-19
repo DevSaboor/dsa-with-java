@@ -73,6 +73,23 @@ if (age >= 18) {
 
 Use nesting when one decision depends on another. If conditions are independent, separate statements may be clearer.
 
+### 🗺️ Visual: How an `if / else if / else` Chain Runs
+
+```mermaid
+flowchart TD
+    A(["Start"]) --> B{"Condition 1 true?"}
+    B -- "Yes" --> C["Run block 1"]
+    B -- "No" --> D{"Condition 2 true?"}
+    D -- "Yes" --> E["Run block 2"]
+    D -- "No" --> F["Run the else block"]
+    C --> G(["Continue after the chain"])
+    E --> G
+    F --> G
+```
+
+Only the **first** branch whose condition is true runs. All the others are skipped.
+
+
 ## 2. ✅ Boolean and Logical Operators
 
 | Operator | Meaning | Example |
@@ -214,6 +231,21 @@ These loops can often solve the same problem. Choose the one that makes the inte
 
 Always trace the initialization, condition, body, and update when debugging a loop.
 
+### 🗺️ Visual: The Life Cycle of a Loop
+
+```mermaid
+flowchart TD
+    A(["Start"]) --> B["Initialize the counter"]
+    B --> C{"Condition true?"}
+    C -- "Yes" --> D["Run the loop body"]
+    D --> E["Update the counter"]
+    E --> C
+    C -- "No" --> F(["Exit the loop"])
+```
+
+A `for` loop packs the same three steps into one line: `for (initialize; condition; update)`.
+
+
 ## 5. 🪆 Nested Loops
 
 A nested loop is a loop inside another loop. The inner loop completes its iterations for each iteration of the outer loop.
@@ -240,6 +272,25 @@ Output:
 The outer loop runs three times. For each outer iteration, the inner loop runs twice, producing six printed pairs.
 
 Do not assume every nested loop is automatically \(O(n^2)\). Complexity depends on the actual iteration counts of both loops.
+
+### 🗺️ Visual: Order of Execution
+
+```text
+for (int i = 1; i <= 3; i++) {          // outer loop: runs 3 times
+    for (int j = 1; j <= 2; j++) {      // inner loop: runs 2 times for EACH i
+        System.out.println(i + "," + j);
+    }
+}
+
+i = 1  →  j = 1, j = 2      prints 1,1   1,2
+i = 2  →  j = 1, j = 2      prints 2,1   2,2
+i = 3  →  j = 1, j = 2      prints 3,1   3,2
+
+Body runs: 3 × 2 = 6 times
+```
+
+The inner loop starts over completely every time the outer loop moves forward one step.
+
 
 ## 6. ⏭️ `break` and `continue`
 
@@ -287,6 +338,25 @@ Output:
 ```
 
 With nested loops, `break` and `continue` affect the nearest enclosing loop, not every loop at once.
+
+### 🗺️ Visual: Where `break` and `continue` Jump To
+
+```mermaid
+flowchart TD
+    A{"Loop condition true?"} -- "No" --> Z(["Loop ends"])
+    A -- "Yes" --> B["Start of loop body"]
+    B --> C{"break reached?"}
+    C -- "Yes" --> Z
+    C -- "No" --> D{"continue reached?"}
+    D -- "Yes" --> U["Next iteration"]
+    D -- "No" --> E["Rest of the body"]
+    E --> U
+    U --> A
+```
+
+- `break` leaves the loop completely.
+- `continue` skips the rest of the current round and goes to the next iteration.
+
 
 ## 7. 🎛️ `switch` Statements
 
@@ -410,6 +480,28 @@ switch (department) {
 
 Keep nested switches small and clearly indented. For complex decision trees, separate methods may improve readability.
 
+### 🗺️ Visual: `break` vs. Fall-Through
+
+With `break` (normal use), when `day = 2`:
+
+```text
+case 1:  A();  break;     ✗ no match → skipped
+case 2:  B();  break;     ✓ match → run B() → break → leave the switch
+case 3:  C();  break;     (never reached)
+```
+
+Without `break` (fall-through), when `day = 2`:
+
+```text
+case 1:  A();             ✗ no match → skipped
+case 2:  B();             ✓ match → run B()
+case 3:  C();             ↓ no break, so it runs C() too
+case 4:  D();  break;     ↓ runs D() → break → leave the switch
+```
+
+Once a case matches, Java keeps running every following case body until it reaches a `break` or the end of the `switch`.
+
+
 ## 8. ⚖️ Comparing Strings Correctly
 
 Use `.equals()` to compare String contents.
@@ -441,6 +533,33 @@ switch (command) {
         System.out.println("Unknown command");
 }
 ```
+
+### 🗺️ Visual: `==` vs. `.equals()`
+
+```java
+String a = "hello";
+String b = "hello";
+String c = new String("hello");
+```
+
+```text
+ variables               objects in memory
+
+ a ───────────┐
+              ├──►  "hello"        (same-text literals share one object)
+ b ───────────┘
+
+ c ──────────────►  "hello"        (separate object, created by new)
+```
+
+```text
+a == b          → true    same object
+a == c          → false   different objects
+a.equals(c)     → true    same characters
+```
+
+`==` asks "are these the same object?". `.equals()` asks "do they contain the same text?". For String content, always use `.equals()`.
+
 
 ## 9. 🧠 Worked Algorithm Examples
 
@@ -571,3 +690,7 @@ When a program behaves unexpectedly:
 - Traditional switch cases can fall through; arrow-style cases do not.
 - Correct condition ordering and boundary checks prevent subtle logic bugs.
 - Dry runs and edge-case testing are essential when verifying algorithms.
+
+---
+
+⬅️ **Previous:** [Chapter 5 — Java Basics](../../05-java-basics/5.1-notes/) &nbsp;|&nbsp; 🏠 [Home](../../README.md) &nbsp;|&nbsp; **Next:** [Chapter 7 — Java Methods](../../07-java-methods/7.1-notes/) ➡️

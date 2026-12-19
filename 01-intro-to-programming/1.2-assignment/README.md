@@ -1,10 +1,10 @@
-# Assignment — Introduction to Programming
+# 📝 Assignment — Introduction to Programming
 
 This assignment tests your understanding of programming paradigms, type checking, and Java references/memory.
 
 ---
 
-## Exercise 1 — Programming Paradigms
+## Q1. 🧬 Programming Paradigms
 
 ### Goal
 
@@ -58,7 +58,7 @@ The difference between **changing state** and **transforming values**, and how t
 
 ---
 
-## Exercise 2 — Static vs. Dynamic Typing
+## Q2. ⚖️ Static vs. Dynamic Typing
 
 ### Goal
 
@@ -113,7 +113,7 @@ The difference between **static and dynamic type checking**, including when type
 
 ---
 
-## Exercise 3 — Memory Trace: References and Heap Objects
+## Q3. 🗄️ Memory Trace: References and Heap Objects
 
 ### Goal
 

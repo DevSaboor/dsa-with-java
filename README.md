@@ -48,7 +48,7 @@ The focus is on gradually building strong fundamentals before moving into more a
 | 01 | [Introduction to Programming](01-intro-to-programming/) | ✅ | ✅ | — | — |
 | 02 | [Flow of Program](02-flow-of-program/) | ✅ | ✅ | — | — |
 | 03 | [Introduction to DSA](03-intro-to-dsa/) | ✅ | ✅ | — | — |
-| 04 | [Introduction to Java](04-introduction-to-java/) | ✅ | ✅ | — | — |
+| 04 | [Introduction to Java](04-intro-to-java/) | ✅ | ✅ | — | — |
 | 05 | [Java Basics](05-java-basics/) | ✅ | ✅ | ✅ Multi-Converter | — |
 | 06 | [Java Control Flow](06-java-control-flow/) | ✅ | ✅ | ✅ Calculator | — |
 | 07 | [Java Methods](07-java-methods/) | ✅ | ✅ | ✅ Number Toolkit | ✅ 5 problems |
@@ -66,7 +66,8 @@ Every chapter follows the same pattern:
 dsa-with-java/
 │
 ├── README.md
-├── images/                       ← diagrams used in notes
+├── CHAPTER_TEMPLATE.md           ← the layout every chapter follows
+├── images/                       ← screenshots used in the early notes
 │
 ├── 07-java-methods/
 │   ├── 7.1-notes/
@@ -86,6 +87,8 @@ dsa-with-java/
 ```
 
 Not every chapter has a mini-project or LeetCode section. Those are added only when the material genuinely fits.
+
+See [`CHAPTER_TEMPLATE.md`](CHAPTER_TEMPLATE.md) for the exact layout every chapter follows.
 
 ---
 

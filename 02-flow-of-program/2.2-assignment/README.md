@@ -1,6 +1,6 @@
 # 📝 Assignment — Flow of Program
 
-## Exercise 1 — Even Numbers from 1 to N
+## Q1. 🔢 Even Numbers from 1 to N
 
 ### Goal
 
@@ -51,7 +51,7 @@ Loops, conditions, modulo, input, and output.
 
 ---
 
-## Exercise 2 — Dry Run: Optimized Prime Check
+## Q2. 🔍 Dry Run: Optimized Prime Check
 
 ### Goal
 
@@ -131,7 +131,7 @@ Dry runs, loop conditions, modulo, and early termination.
 
 ---
 
-## Exercise 3 — Edge Case: N <= 1
+## Q3. 🚧 Edge Case: N <= 1
 
 ### Goal
 
@@ -177,7 +177,7 @@ Input validation and edge-case handling.
 
 ---
 
-## Exercise 4 — Flowchart Practice
+## Q4. 📊 Flowchart Practice
 
 ### Task
 
